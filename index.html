@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spending Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>💰 Spending Tracker</h1>
+
+<div class="card">
+<h2>Add Weekly Expense</h2>
+<input id="desc" placeholder="Expense description">
+<input id="amount" type="number" placeholder="Amount">
+<button onclick="addExpense()">Add Expense</button>
+<button onclick="exportCSV()">Export Spreadsheet (CSV)</button>
+<input type="file" id="importFile" accept=".csv" onchange="importCSV(event)">
+</div>
+
+<div class="card">
+<h2>Expenses</h2>
+<ul id="expenses"></ul>
+<p><strong>Total:</strong> $<span id="total">0</span></p>
+</div>
+
+<div class="card">
+<h2>Visual Checklist</h2>
+<input id="taskInput" placeholder="Add checklist item">
+<button onclick="addTask()">Add</button>
+<ul id="tasks"></ul>
+</div>
+
+<div class="card">
+<h2>Goal Tracker</h2>
+<input id="goalName" placeholder="Goal name">
+<input id="goalCost" type="number" placeholder="Target amount">
+<button onclick="addGoal()">Add Goal</button>
+<ul id="goals"></ul>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
